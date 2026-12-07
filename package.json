@@ -10,6 +10,10 @@
     "serve": "docusaurus serve",
     "clear": "docusaurus clear"
   },
+  "overrides": {
+    "websocket-driver": "0.8.3",
+    "tinypool": "2.1.2"
+  },
   "dependencies": {
     "@docusaurus/core": "^3.4.0",
     "@docusaurus/preset-classic": "^3.4.0",
